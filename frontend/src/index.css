@@ -1,0 +1,285 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", sans-serif;
+  --color-primary: #004ac6;
+  --color-primary-hover: #1d4ed8;
+  --color-primary-light: #dbeafe;
+  --color-primary-container: #2563eb;
+  --color-secondary: #006b5f;
+  --color-secondary-light: #ccfbf1;
+  --color-bg-main: #f8fafc;
+  --color-bg-card: #ffffff;
+  --color-surface: #ffffff;
+  --color-text-primary: #0f172a;
+  --color-text-secondary: #64748b;
+  --color-text-muted: #94a3b8;
+  --color-border-base: #e5e7eb;
+  --color-border-input: #cbd5e1;
+  --color-surface-container: #ededf9;
+  --color-surface-container-low: #f3f3fe;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-high: #e4e7f2;
+  --color-on-surface: #191b23;
+  --color-on-surface-variant: #475569;
+  --color-success: #22c55e;
+  --color-warning: #f59e0b;
+  --color-danger: #ef4444;
+  --color-error: #ba1a1a;
+  --color-on-primary: #ffffff;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+  --radius-2xl: 1rem;
+  --radius-3xl: 1.5rem;
+  --spacing-sidebar-width: 280px;
+  --spacing-navbar-height: 72px;
+  --spacing-page-padding: 24px;
+  --spacing-card-gap: 24px;
+  --spacing-max-content-width: 1600px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: #f8fafc;
+}
+
+#root {
+  min-height: 100svh;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.sidebar-active {
+  background-color: #004ac6;
+  color: #ffffff !important;
+  font-weight: 700;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #e5e7eb;
+  border-radius: 10px;
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+input,
+select,
+textarea,
+button {
+  font: inherit;
+}
+
+@media (max-width: 1023px) {
+  table {
+    min-width: 760px;
+  }
+
+  .overflow-hidden:has(table) {
+    overflow-x: auto;
+  }
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 12mm;
+  }
+
+  html,
+  body,
+  #root {
+    background: #ffffff !important;
+  }
+
+  * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  aside,
+  header,
+  .print-hide,
+  button {
+    display: none !important;
+  }
+
+  main {
+    margin: 0 !important;
+    padding: 0 !important;
+    max-width: none !important;
+    width: 100% !important;
+  }
+
+  .report-print-header {
+    margin-bottom: 14px !important;
+  }
+
+  .report-print-root {
+    display: block !important;
+  }
+
+  .report-print-section {
+    display: block !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+    margin-bottom: 16px !important;
+  }
+
+  .report-print-card {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    margin-bottom: 12px !important;
+    box-shadow: none !important;
+  }
+
+  .report-print-summary {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+  }
+
+  .report-print-root .grid:not(.report-print-summary) {
+    display: block !important;
+  }
+
+  .report-print-root .h-72,
+  .report-print-root .h-64 {
+    height: 170px !important;
+  }
+
+  .report-print-root table,
+  .report-print-root thead,
+  .report-print-root tbody,
+  .report-print-root tr,
+  .report-print-root td,
+  .report-print-root th {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .report-print-root table {
+    min-width: 0 !important;
+    width: 100% !important;
+  }
+
+  .report-print-root thead {
+    display: table-header-group;
+  }
+
+  .report-print-root tr {
+    page-break-after: auto;
+  }
+
+  .report-print-root .rounded-2xl,
+  .report-print-root .rounded-xl,
+  .report-print-root .rounded-lg {
+    border-radius: 8px !important;
+  }
+
+  .report-print-root .p-6 {
+    padding: 14px !important;
+  }
+
+  .report-print-root .mb-6 {
+    margin-bottom: 10px !important;
+  }
+
+  .invoice-print-root {
+    display: block !important;
+  }
+
+  .invoice-print-header {
+    display: block !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+    margin-bottom: 12px !important;
+  }
+
+  .invoice-print-root > div {
+    width: 100% !important;
+  }
+
+  .invoice-print-card {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    box-shadow: none !important;
+    margin-bottom: 12px !important;
+  }
+
+  .invoice-print-root .space-y-6 > :not(:last-child) {
+    margin-bottom: 12px !important;
+  }
+
+  .invoice-print-root table,
+  .invoice-print-root thead,
+  .invoice-print-root tbody,
+  .invoice-print-root tr,
+  .invoice-print-root td,
+  .invoice-print-root th {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .invoice-print-root table {
+    min-width: 0 !important;
+    width: 100% !important;
+  }
+
+  .invoice-print-root thead {
+    display: table-header-group;
+  }
+
+  .invoice-print-root .rounded-2xl,
+  .invoice-print-root .rounded-xl {
+    border-radius: 8px !important;
+  }
+
+  .invoice-print-root .p-6 {
+    padding: 14px !important;
+  }
+
+  .invoice-print-root .px-6 {
+    padding-left: 14px !important;
+    padding-right: 14px !important;
+  }
+
+  .invoice-print-root .py-4 {
+    padding-top: 10px !important;
+    padding-bottom: 10px !important;
+  }
+}

@@ -1,0 +1,14 @@
+ALTER TABLE `PayrollItem` ADD COLUMN `baseSalary` DECIMAL(12, 2) NOT NULL DEFAULT 0;
+ALTER TABLE `PayrollItem` ADD COLUMN `treatmentBonus` DECIMAL(12, 2) NOT NULL DEFAULT 0;
+ALTER TABLE `PayrollItem` ADD COLUMN `overtimeBonus` DECIMAL(12, 2) NOT NULL DEFAULT 0;
+
+CREATE TABLE `PayrollSetting` (
+  `id` INTEGER NOT NULL AUTO_INCREMENT,
+  `key` VARCHAR(191) NOT NULL,
+  `value` JSON NOT NULL,
+  `createdAt` DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  `updatedAt` DATETIME(3) NOT NULL,
+
+  UNIQUE INDEX `PayrollSetting_key_key`(`key`),
+  PRIMARY KEY (`id`)
+) DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;

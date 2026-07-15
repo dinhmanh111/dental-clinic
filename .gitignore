@@ -1,0 +1,12 @@
+.DS_Store
+.env
+backend/.env
+node_modules/
+.vite/
+.mysql-data*/
+.mysql-data-qa/
+.mysql-data.backup-*/
+frontend/dist/
+frontend/node_modules/
+frontend/node_modules/.vite/
+backend/node_modules/

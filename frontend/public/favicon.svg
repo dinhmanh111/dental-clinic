@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="DentalPro">
+  <defs>
+    <linearGradient id="bg" x1="10" y1="8" x2="54" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0f7cff"/>
+      <stop offset="1" stop-color="#0647b8"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="21" y1="17" x2="43" y2="52" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#dff6ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="url(#bg)"/>
+  <path fill="url(#shine)" d="M32 15.3c-2.5 0-4.8-1.4-7.8-1.4-6.2 0-10.2 5-10.2 11.4 0 4.7 2.3 8.3 4.1 11.3 1.6 2.8 2.3 5.8 2.9 9.7.7 4.5 2.5 7.7 5.1 7.7 2.1 0 2.7-2.1 3.4-5.7.5-2.6 1.1-5.2 2.5-5.2s2 2.6 2.5 5.2c.7 3.6 1.3 5.7 3.4 5.7 2.6 0 4.4-3.2 5.1-7.7.6-3.9 1.3-6.9 2.9-9.7 1.8-3 4.1-6.6 4.1-11.3 0-6.4-4-11.4-10.2-11.4-3 0-5.3 1.4-7.8 1.4Z"/>
+  <path fill="#0a5bd3" fill-opacity=".16" d="M24.2 17.8c3 0 5.3 1.3 7.8 1.3s4.8-1.3 7.8-1.3c4.4 0 7.4 2.8 8.5 6.8-.3-5.9-4.2-10.7-10-10.7-2.5 0-4.6 1.1-6.3 1.3-1.7-.2-3.8-1.3-6.3-1.3-5.8 0-9.7 4.8-10 10.7 1.1-4 4.1-6.8 8.5-6.8Z"/>
+  <path fill="#27d3a2" d="M46.5 9a2.5 2.5 0 0 1 2.5 2.5V15h3.5a2.5 2.5 0 0 1 0 5H49v3.5a2.5 2.5 0 0 1-5 0V20h-3.5a2.5 2.5 0 0 1 0-5H44v-3.5A2.5 2.5 0 0 1 46.5 9Z"/>
+</svg>
